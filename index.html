@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turret Train: Monster Hunter</title>
+<meta name="description" content="Build a train full of turrets, ride through the night and beat giant bosses. An Android game.">
+<meta name="theme-color" content="#1d1238">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Game; src: url(font.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #1d1238; color: #efe9fb; font: 17px/1.6 system-ui, -apple-system, Roboto, sans-serif; }
+h1, h2 { font-family: Game, Impact, sans-serif; font-weight: 800; line-height: 1; margin: 0; text-transform: uppercase; }
+a { color: #ffd23f; }
+a:focus-visible { outline: 3px solid #ffd23f; outline-offset: 3px; }
+
+.hero { background: #1d1238 url(hero.jpg) 72% bottom / cover no-repeat; height: 62vw; min-height: 300px; max-height: 820px; }
+.intro { padding: 28px 20px 48px; max-width: 620px; margin: 0 auto; }
+h1 { font-size: 76px; color: #fff; }
+h1 b { color: #ffd23f; font-weight: 800; }
+h1 small { display: table; margin-top: 14px; padding: 8px 14px 9px; border-radius: 8px; background: #c9451a; color: #fff; font-size: 27px; }
+.intro p { font-size: 20px; line-height: 1.5; margin: 20px 0; }
+.soon { display: inline-block; padding: 12px 20px; border-radius: 10px; background: #ffd23f; color: #2a1440; font-weight: 700; }
+
+.shots { background: #140b29; padding: 48px 0; }
+.shots h2, .policy h2 { font-size: 42px; }
+.shots h2 { max-width: 1080px; margin: 0 auto 24px; padding: 0 20px; }
+.row { display: flex; gap: 14px; overflow-x: auto; padding: 0 20px 14px; max-width: 1080px; margin: 0 auto; scroll-snap-type: x mandatory; scroll-padding: 20px; }
+.row img { flex: none; width: 236px; height: 420px; border-radius: 14px; scroll-snap-align: start; }
+
+.policy { background: #fbf8f3; color: #2b2338; padding: 52px 20px; }
+.policy div { max-width: 660px; margin: 0 auto; }
+.policy h3 { font-size: 19px; margin: 28px 0 4px; }
+.policy p { margin: 8px 0 0; }
+.policy h2 + p { margin-top: 18px; }
+.policy a { color: #a3340f; }
+
+footer { padding: 28px 20px 40px; text-align: center; font-size: 15px; color: #c3b6de; }
+
+@media (min-width: 900px) {
+  .hero { display: flex; align-items: center; height: 56vw; background-position: center bottom; }
+  .top { position: relative; }
+  .intro { position: absolute; left: 6vw; top: 0; bottom: 0; width: 480px; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .intro p { color: #fff; font-weight: 600; text-shadow: 0 1px 3px #1d1238, 0 0 18px #1d1238; }
+  h1 { font-size: 128px; line-height: .92; }
+  h1 small { font-size: 40px; }
+  .row { flex-wrap: wrap; overflow: visible; gap: 20px; }
+  .row img { width: 333px; height: 592px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="hero" role="img" aria-label="A red steam train rides at sunset with a giant three-headed hydra behind it"></div>
+  <div class="intro">
+    <h1>Turret <b>Train</b> <small>Monster Hunter</small></h1>
+    <p>Build a train full of turrets, ride through the night and beat giant bosses.</p>
+    <span class="soon">Coming soon to Google Play</span>
+  </div>
+</header>
+
+<main>
+<section class="shots">
+  <h2>What's on board</h2>
+  <div class="row" tabindex="0" aria-label="Pictures from the game">
+    <img src="bosses.jpg" width="236" height="420" alt="24 giant bosses: a giant octopus with a crown">
+    <img src="train.jpg" width="236" height="420" alt="Grow your train up to 12 cars">
+    <img src="guns.jpg" width="236" height="420" alt="18 guns">
+    <img src="powers.jpg" width="236" height="420" alt="Powers to pick along the way">
+    <img src="lands.jpg" width="236" height="420" alt="25 lands and 500 levels">
+    <img src="heroes.jpg" width="236" height="420" alt="7 heroes">
+  </div>
+</section>
+
+<section class="policy" id="privacy">
+<div>
+  <h2>Privacy policy</h2>
+  <p>This policy is for Turret Train: Monster Hunter, an Android game. Last updated: December 30, 2026.</p>
+  <p>The game has no accounts and never asks for your name, email or phone number.</p>
+
+  <h3>On your phone</h3>
+  <p>Your progress and settings are saved on your phone. If phone backup is on, Google may keep a copy in your own Google account. Deleting the game, or using Start over in Settings, removes them from the phone.</p>
+
+  <h3>Ads</h3>
+  <p>The game shows ads through Google AdMob. Google and its ad partners may collect your advertising ID, IP address, approximate location worked out from it, device details, crash and performance data, and how you use the app and its ads. They use this to show and measure ads, for analytics and to prevent fraud. Where the law requires it, you are asked for your choice first, and you can change it in Settings under Privacy choices. You can also reset or delete the advertising ID in your phone's settings.</p>
+
+  <h3>Purchases</h3>
+  <p>Google Play handles every payment. The game only learns what you bought and an order number, so it can give you the items. It never sees your card.</p>
+
+  <h3>Security, storage and deletion</h3>
+  <p>Data sent for ads and purchases is encrypted on its way to Google. The developer runs no server and keeps no data about you there. Google keeps ad and payment data as described in <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+  <h3>Children</h3>
+  <p>The game is not made for children under 13.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about the game or your privacy: YOUR-EMAIL-HERE</p>
+</div>
+</section>
+</main>
+
+<footer>Turret Train: Monster Hunter &middot; <a href="#privacy">Privacy policy</a></footer>
+
+</body>
+</html>
